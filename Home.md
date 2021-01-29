@@ -1,1 +1,1 @@
-Welcome to the starsky wiki!
+[See the documentation](https://qdraw.github.io/starsky/)
