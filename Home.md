@@ -1,1 +1,1 @@
-[See the documentation](https://qdraw.github.io/starsky/)
+[See the documentation](https://docs.qdraw.nl)
